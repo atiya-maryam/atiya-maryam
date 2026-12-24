@@ -49,14 +49,20 @@
     @keyframes shine { 0%, 100% { opacity: .36 } 50% { opacity: 1 } }
     @keyframes drift { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(9px) } }
     .signal { opacity: 0 }
+    @keyframes breathe {
+      0%, 100% { opacity: .16 }
+      50% { opacity: 1 }
+    }
+    .eyes { animation: blink 7s ease-in-out infinite }
+    .beacon { animation: breathe 4.6s ease-in-out infinite }
+    .spark { animation: shine 5s ease-in-out infinite }
+    .spark.alt { animation-delay: -2.5s }
+    /* Keep the large elements still when reduced motion is requested. */
     @media (prefers-reduced-motion: no-preference) {
       .bot { animation: hover 4s ease-in-out infinite }
       .hand { animation: wave 6s ease-in-out infinite }
-      .eyes { animation: blink 7s ease-in-out infinite }
       .signal { opacity: .95; animation: flow 5s linear -1.1s infinite }
       .signal.alt { animation-duration: 6.5s; animation-delay: -4.6s }
-      .spark { animation: shine 3.2s ease-in-out infinite }
-      .spark.alt { animation-delay: -1.5s }
       .waves { animation: drift 7s ease-in-out infinite }
     }
   </style>
@@ -101,8 +107,12 @@
       <!-- Antenna, headphones and visor -->
       <g transform="rotate(-5 0 102)">
         <path d="M0 60V36" stroke="#C0E5FC" stroke-width="6" stroke-linecap="round"/>
-        <circle class="spark" cy="33" r="23" fill="url(#glow)"/>
-        <circle cy="33" r="7.5" fill="#72FFE3" stroke="#CBFFF9" stroke-width="2"/>
+        <circle cy="33" r="7.5" fill="#3384B4" stroke="#CBFFF9" stroke-width="2"/>
+        <g class="beacon">
+          <circle cy="33" r="27" fill="url(#glow)"/>
+          <circle cy="33" r="7.5" fill="#79FFEA"/>
+          <circle cy="33" r="12.5" fill="none" stroke="#6BFADD" stroke-width="1.4" opacity=".72"/>
+        </g>
         <rect x="-83" y="87" width="166" height="38" rx="15" fill="#5283B6" stroke="#ABD7EC" stroke-width="2.5"/>
         <path d="M-81 100v11m162-11v11" stroke="#6CFFE7" stroke-width="6" stroke-linecap="round"/>
         <rect x="-71" y="54" width="142" height="99" rx="43" fill="url(#shell)" stroke="#ECFBFF" stroke-width="2"/>
