@@ -1,4 +1,4 @@
-![Atiya Maryam · Applied AI and Machine Learning](./banner.svg)
+![Atiya Maryam · Applied AI and Machine Learning](https://github.com/atiya-maryam/atiya-maryam/raw/d089841c3f6f913609376100891709f759ef12eb/banner.svg)
 
 I’m an AI/ML intern based in Lahore, Pakistan. I build tools that help people check AI suggestions for themselves, whether they’re testing a code fix or reviewing a contract clause.
 
