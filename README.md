@@ -1,4 +1,4 @@
-![Atiya Maryam · Applied AI and Machine Learning](https://github.com/atiya-maryam/atiya-maryam/raw/d089841c3f6f913609376100891709f759ef12eb/banner.svg)
+![Atiya Maryam · AI/ML Intern · Animated Python, code and AI terminal](./profile-terminal.svg)
 
 ## About me
 
