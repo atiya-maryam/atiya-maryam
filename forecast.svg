@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="256" viewBox="0 0 512 256" font-family="Inter, Segoe UI, Arial, sans-serif" role="img">
+  <title>Forecaster AI</title>
+  
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".7">
+      <stop stop-color="#101F37"/><stop offset="1" stop-color="#0B1629"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#7BC6FF" stop-opacity=".19"/><stop offset="1" stop-color="#7BC6FF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="510" height="254" rx="20" fill="url(#bg)" stroke="#293E59" stroke-width="2"/>
+  <circle cx="443" cy="57" r="127" fill="url(#halo)"/>
+  <path d="M27 2h60" stroke="#7BC6FF" stroke-width="4" stroke-linecap="round"/>
+  <text x="28" y="37" font-size="14" fill="#7BC6FF" font-weight="700" letter-spacing="1.6">PREDICTIVE ANALYTICS</text>
+  <text x="26" y="81" font-size="31" fill="#F5FAFF" font-weight="700" letter-spacing="-.65">Forecaster AI</text>
+  <path transform="translate(420 22)" d="M7 7v41h43M14 36l10-12 8 5 15-17M36 12h11v11" stroke="#7BC6FF" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" fill="none"/>
+  <text x="28" y="116" font-size="20" fill="#C0D2E8" font-weight="500" >Change ad budgets across three channels</text>
+  <text x="28" y="143" font-size="20" fill="#C0D2E8" font-weight="500" >and see how predicted sales respond.</text>
+  <rect x="27" y="166" width="114" height="29" rx="8" fill="#7BC6FF" opacity=".095"/>
+    <text x="84" y="186" font-size="15" fill="#7BC6FF" font-weight="600" text-anchor="middle">JavaScript</text>
+<rect x="149" y="166" width="114" height="29" rx="8" fill="#7BC6FF" opacity=".095"/>
+    <text x="206" y="186" font-size="15" fill="#7BC6FF" font-weight="600" text-anchor="middle">Regression</text>
+  <path d="M27 210H485" stroke="#293E59"/>
+  <text x="28" y="238" font-size="16" fill="#7BC6FF" font-weight="650" >View source</text>
+  <path d="M136 237l10-10h-9m9 0v9" stroke="#7BC6FF" stroke-width="2" fill="none"/>
+  <text x="462" y="238" font-size="16" fill="#94ABC6" font-weight="600" >03</text>
+  
+</svg>

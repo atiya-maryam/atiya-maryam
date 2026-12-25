@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="259" height="52" viewBox="0 0 259 52" font-family="Inter, Segoe UI, Arial, sans-serif" role="img">
+  <title>MediInsight sign-in</title>
+  <rect x="1" y="1" width="257" height="50" rx="13" fill="#102138" stroke="#7BC6FF" stroke-width="1.7"/>
+  <g transform="translate(16 14)" fill="none" stroke="#7BC6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10V8a6 6 0 0 1 12 0v2M4 10h16v12H4zm8 5v2"/></g>
+  <text x="50" y="32" font-size="18" fill="#EDF8FF" font-weight="650" >MediInsight sign-in</text>
+  <path transform="translate(229 20)" d="M0 12 12 0H2m10 0v10" fill="none" stroke="#7BC6FF" stroke-width="2"/>
+</svg>

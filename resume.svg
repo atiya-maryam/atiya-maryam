@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="256" viewBox="0 0 512 256" font-family="Inter, Segoe UI, Arial, sans-serif" role="img">
+  <title>Résumé Screening</title>
+  
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".7">
+      <stop stop-color="#101F37"/><stop offset="1" stop-color="#0B1629"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#BEA2FF" stop-opacity=".19"/><stop offset="1" stop-color="#BEA2FF" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="510" height="254" rx="20" fill="url(#bg)" stroke="#293E59" stroke-width="2"/>
+  <circle cx="443" cy="57" r="127" fill="url(#halo)"/>
+  <path d="M27 2h60" stroke="#BEA2FF" stroke-width="4" stroke-linecap="round"/>
+  <text x="28" y="37" font-size="14" fill="#BEA2FF" font-weight="700" letter-spacing="1.6">SEMANTIC SEARCH</text>
+  <text x="26" y="81" font-size="31" fill="#F5FAFF" font-weight="700" letter-spacing="-.65">Résumé Screening</text>
+  <path transform="translate(420 22)" d="M32 17a8 8 0 1 1-16 0 8 8 0 1 1 16 0M6 45q1-14 18-14l6 1M32 39l6 6 13-16" stroke="#BEA2FF" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" fill="none"/>
+  <text x="28" y="116" font-size="20" fill="#C0D2E8" font-weight="500" >Compare skills with a job description</text>
+  <text x="28" y="143" font-size="20" fill="#C0D2E8" font-weight="500" >and inspect the score for each match.</text>
+  <rect x="27" y="166" width="70" height="29" rx="8" fill="#BEA2FF" opacity=".095"/>
+    <text x="62" y="186" font-size="15" fill="#BEA2FF" font-weight="600" text-anchor="middle">spaCy</text>
+<rect x="105" y="166" width="114" height="29" rx="8" fill="#BEA2FF" opacity=".095"/>
+    <text x="162" y="186" font-size="15" fill="#BEA2FF" font-weight="600" text-anchor="middle">Embeddings</text>
+<rect x="227" y="166" width="105.2" height="29" rx="8" fill="#BEA2FF" opacity=".095"/>
+    <text x="279.6" y="186" font-size="15" fill="#BEA2FF" font-weight="600" text-anchor="middle">Streamlit</text>
+  <path d="M27 210H485" stroke="#293E59"/>
+  <text x="28" y="238" font-size="16" fill="#BEA2FF" font-weight="650" >View source</text>
+  <path d="M136 237l10-10h-9m9 0v9" stroke="#BEA2FF" stroke-width="2" fill="none"/>
+  <text x="462" y="238" font-size="16" fill="#94ABC6" font-weight="600" >05</text>
+  
+</svg>
