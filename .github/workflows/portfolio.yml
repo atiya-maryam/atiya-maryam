@@ -1,0 +1,68 @@
+name: Refresh profile artwork
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - visuals.mjs
+      - .github/workflows/portfolio.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-artwork
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main' && github.repository == 'atiya-maryam/atiya-maryam'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the calendar and renderer from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/visuals.mjs?ref=$GITHUB_SHA" \
+            --jq .content | base64 --decode > visuals.mjs
+          gh api graphql -f query='
+            query {
+              user(login: "atiya-maryam") {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date weekday contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar' > calendar.json
+
+      - name: Render the SVG files
+        run: |
+          node visuals.mjs calendar.json artwork
+          test "$(find artwork -name '*.svg' -type f | wc -l)" -eq 12
+
+      - name: Update only the profile-assets branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git init -q -b profile-assets output
+          cd output
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code --heads origin profile-assets >/dev/null; then
+            git fetch --depth 1 origin refs/heads/profile-assets
+            git checkout -q -B profile-assets FETCH_HEAD
+          fi
+          cp ../artwork/*.svg .
+          git add -- *.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -q -m 'Refresh portfolio artwork and contribution stats'
+            git push origin HEAD:refs/heads/profile-assets
+          fi
