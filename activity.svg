@@ -495,7 +495,8 @@
   <rect x="975.3" y="258" width="14" height="14" fill="#203552" rx="3"/>
   <rect x="993.8" y="144" width="14" height="14" fill="#203552" rx="3"/>
   <rect x="993.8" y="163" width="14" height="14" fill="#203552" rx="3"/>
-  <rect x="993.8" y="182" width="14" height="14" fill="#203552" rx="3"/></g>
+  <rect x="993.8" y="182" width="14" height="14" fill="#203552" rx="3"/>
+  <rect x="993.8" y="201" width="14" height="14" fill="#203552" rx="3"/></g>
   <g clip-path="url(#field)">
   <g class="snake" style="--shift:-0.72s">
     <rect x="-8" y="-8" width="16" height="16" rx="5" fill="#AA8CFF" opacity="0.31999999999999995"/>
@@ -534,5 +535,5 @@
     <circle cx="-3" cy="-3" r="1.65" fill="#221D46"/><circle cx="-3" cy="3" r="1.65" fill="#221D46"/>
   </g></g>
   <text x="30" y="311" font-size="17" fill="#9AB8D1" font-weight="650" letter-spacing="1.6">LAST 12 MONTHS</text>
-  <text x="1010" y="311" font-size="17" fill="#A4C3D8" font-weight="500" text-anchor="end">Through 2026-12-29</text>
+  <text x="1010" y="311" font-size="17" fill="#A4C3D8" font-weight="500" text-anchor="end">Through 2026-12-30</text>
 </svg>
