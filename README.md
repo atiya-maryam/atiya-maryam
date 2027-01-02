@@ -30,6 +30,7 @@ Forecaster AI and MediInsight AI both open on a sign-in page.
 <p align="center">
   <a href="https://atiya-maryam.github.io/Sales-Forecast-AI/"><img src="https://raw.githubusercontent.com/atiya-maryam/atiya-maryam/profile-assets/open-forecast.svg" width="240" alt="Open Forecaster AI"></a>
   <a href="https://medi-insight-ai-gamma.vercel.app/"><img src="https://raw.githubusercontent.com/atiya-maryam/atiya-maryam/profile-assets/open-medi.svg" width="238" alt="Sign in to MediInsight AI"></a>
+  <a href="https://huggingface.co/atiya-maryam/spaces"><img src="https://raw.githubusercontent.com/atiya-maryam/atiya-maryam/profile-assets/huggingface.svg" width="201" alt="Explore all six apps on Hugging Face"></a>
 </p>
 
 ## Tech stack
@@ -51,5 +52,5 @@ Forecaster AI and MediInsight AI both open on a sign-in page.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/atiya-maryam/"><img src="https://raw.githubusercontent.com/atiya-maryam/atiya-maryam/profile-assets/linkedin.svg" width="158" alt="Atiya Maryam on LinkedIn"></a>
-  <a href="https://huggingface.co/maryam1315"><img src="https://raw.githubusercontent.com/atiya-maryam/atiya-maryam/profile-assets/huggingface.svg" width="201" alt="Atiya Maryam on Hugging Face"></a>
+  <a href="https://huggingface.co/atiya-maryam"><img src="https://raw.githubusercontent.com/atiya-maryam/atiya-maryam/profile-assets/huggingface.svg" width="201" alt="Atiya Maryam on Hugging Face"></a>
 </p>
